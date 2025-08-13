@@ -5,8 +5,8 @@ public class Main {
     public static void main(String[] args) throws Exception {
         Scanner sc=new Scanner(System.in);
         final String url="jdbc:mysql://localhost:3306/Library";
-        final String user="root";
-        final String password="JavaSql@192005";
+        final String user="user_name";
+        final String password="your_pass";
         Connection con=DriverManager.getConnection(url, user, password);
         boolean loop=true;
         while(loop){
